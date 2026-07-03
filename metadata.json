@@ -1,0 +1,6 @@
+{
+  "name": "Placement Preparation Portal",
+  "description": "An interactive, fully-featured preparation platform with a simulated coding editor, aptitude quizzes, company-specific guides, resume builder, and real-time progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
